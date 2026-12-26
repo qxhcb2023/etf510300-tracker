@@ -1,6 +1,6 @@
 {
   "requested_start": "2026-01-01",
-  "requested_end": "2026-12-26",
+  "requested_end": "2026-12-27",
   "source": "https://www.sse.com.cn/market/funddata/volumn/etfvolumn/",
   "unit": "万份",
   "records": [
@@ -1909,7 +1909,52 @@
       "checked_at": "2026-12-26T03:59:38.849261+08:00"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "date": "2026-12-17",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-18",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-19",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-20",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-21",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-22",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-23",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-24",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-25",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-26",
+      "error": "URLError"
+    },
+    {
+      "date": "2026-12-27",
+      "error": "URLError"
+    }
+  ],
   "days_without_record": [
     "2026-01-01",
     "2026-01-02",
@@ -2032,7 +2077,8 @@
     "2026-12-13",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "checked_dates": [
     "2026-01-01",
@@ -2397,5 +2443,5 @@
     "2026-12-26"
   ],
   "last_success_at": "2026-12-26T03:59:39.871551+08:00",
-  "last_attempt_at": "2026-12-26T03:59:40.171724+08:00"
+  "last_attempt_at": "2026-12-27T03:16:47.132264+08:00"
 }
